@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="PinConnect AI: un proyecto para conectar Pinterest con inteligencia artificial.">
+<title>PinConnect AI | Inspiración inteligente</title>
+<style>
+:root {
+  --bg: #f8f8fc;
+  --dark: #17172a;
+  --purple: #7556e8;
+  --muted: #77778a;
+  --white: #fff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 8%;
+  background: white;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 800;
+}
+.logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: var(--purple);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  font-size: 21px;
+}
+nav a {
+  color: var(--dark);
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 14px;
+}
+.hero {
+  text-align: center;
+  padding: 105px 20px 90px;
+  background: linear-gradient(135deg,#f1edff,#faf9ff,#eeeaff);
+}
+.tag {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 30px;
+  background: #e8e1ff;
+  color: #6242d0;
+  font-size: 13px;
+  font-weight: bold;
+}
+h1 {
+  font-size: clamp(38px,7vw,68px);
+  max-width: 850px;
+  margin: 25px auto;
+  line-height: 1.08;
+}
+.highlight { color: var(--purple); }
+.hero p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.7;
+}
+.section {
+  padding: 75px 8%;
+  text-align: center;
+}
+.section h2 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+.subtitle {
+  color: var(--muted);
+  line-height: 1.6;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+  margin-top: 38px;
+  text-align: left;
+}
+.card {
+  background: white;
+  border: 1px solid #eceaf4;
+  border-radius: 18px;
+  padding: 27px;
+}
+.card .symbol {
+  font-size: 27px;
+}
+.card h3 { margin-bottom: 10px; }
+.card p {
+  color: var(--muted);
+  line-height: 1.6;
+  font-size: 14px;
+}
+.about {
+  background: white;
+}
+.about p {
+  max-width: 720px;
+  margin: 20px auto;
+  color: var(--muted);
+  line-height: 1.8;
+}
+.notice {
+  background: #f0edff;
+  border-radius: 16px;
+  padding: 22px;
+  max-width: 700px;
+  margin: 30px auto;
+  color: #55419e;
+  line-height: 1.6;
+}
+footer {
+  padding: 30px 8%;
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  font-size: 13px;
+}
+footer a {
+  color: #c8baff;
+  text-decoration: none;
+  margin: 0 10px;
+}
+@media(max-width:600px) {
+  header { padding: 17px 5%; }
+  nav a { margin-left: 10px; font-size: 12px; }
+  .hero { padding: 75px 20px; }
+  .section { padding: 55px 6%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo">P</div>
+    PinConnect AI
+  </div>
+  <nav>
+    <a href="#funciones">Funciones</a>
+    <a href="#nosotros">Proyecto</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <span class="tag">INTELIGENCIA ARTIFICIAL + CREATIVIDAD</span>
+  <h1>Tu inspiración,<br><span class="highlight">más conectada.</span></h1>
+  <p>
+    Estamos desarrollando una nueva forma de explorar,
+    organizar y gestionar la inspiración de Pinterest
+    mediante herramientas de inteligencia artificial.
+  </p>
+</section>
+
+<section class="section" id="funciones">
+  <h2>Un mundo de posibilidades</h2>
+  <p class="subtitle">
+    Estas son las funciones que queremos desarrollar.
+  </p>
+
+  <div class="cards">
+    <article class="card">
+      <div class="symbol">⌕</div>
+      <h3>Búsqueda inteligente</h3>
+      <p>Explorar ideas e inspiración mediante búsquedas asistidas por IA.</p>
+    </article>
+
+    <article class="card">
+      <div class="symbol">▦</div>
+      <h3>Tus tableros</h3>
+      <p>Consultar y organizar tus tableros y Pines personales.</p>
+    </article>
+
+    <article class="card">
+      <div class="symbol">♡</div>
+      <h3>Guardar Pines</h3>
+      <p>Facilitar el guardado de publicaciones en tus tableros.</p>
+    </article>
+
+    <article class="card">
+      <div class="symbol">✦</div>
+      <h3>Crear publicaciones</h3>
+      <p>Preparar nuevas publicaciones con ayuda de inteligencia artificial.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section about" id="nosotros">
+  <h2>Sobre PinConnect AI</h2>
+  <p>
+    PinConnect AI es un proyecto independiente en desarrollo.
+    Nuestro objetivo es crear una integración que permita
+    conectar Pinterest con asistentes de inteligencia artificial,
+    facilitando la búsqueda y gestión de contenido.
+  </p>
+  <div class="notice">
+    <strong>Estado del proyecto</strong><br>
+    Actualmente estamos desarrollando y preparando la integración.
+    Las funciones todavía no están disponibles y no se recopilan
+    datos de cuentas de Pinterest mediante este sitio.
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 PinConnect AI. Proyecto independiente.</p>
+  <a href="privacy.html">Política de privacidad</a>
+  <p>Sin afiliación oficial con Pinterest.</p>
+</footer>
+
+</body>
+</html>
