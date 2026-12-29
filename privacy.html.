@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de privacidad | PinConnect AI</title>
+<style>
+body {
+  margin: 0;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  background: #f8f8fc;
+  color: #202033;
+  line-height: 1.7;
+}
+main {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+}
+h1, h2 { color: #7556e8; }
+a { color: #7556e8; }
+.updated { color: #777; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+<a href="index.html">← Volver a PinConnect AI</a>
+
+<h1>Política de privacidad</h1>
+<p class="updated">Última actualización: 28 de diciembre de 2026</p>
+
+<h2>1. Introducción</h2>
+<p>
+PinConnect AI es un proyecto independiente en desarrollo
+que busca crear una herramienta de integración entre
+Pinterest y asistentes de inteligencia artificial.
+</p>
+
+<h2>2. Estado actual</h2>
+<p>
+Actualmente este sitio web es únicamente informativo.
+No ofrece conexión con cuentas de Pinterest, no solicita
+credenciales y no recopila Pines ni tableros.
+</p>
+
+<h2>3. Datos personales</h2>
+<p>
+En esta etapa no disponemos de un sistema propio para
+recopilar o almacenar datos personales de los usuarios.
+El proveedor de alojamiento web puede procesar datos
+técnicos necesarios para entregar el sitio.
+</p>
+
+<h2>4. Integración futura</h2>
+<p>
+Si desarrollamos una integración con Pinterest,
+publicaremos una versión actualizada de esta política
+antes de habilitarla. Explicaremos qué datos se
+consultarán, para qué se utilizarán, cómo se protegerán
+y cómo podrán eliminarse.
+</p>
+
+<h2>5. Seguridad</h2>
+<p>
+La seguridad y la protección de los datos serán
+consideraciones fundamentales en el desarrollo
+de este proyecto.
+</p>
+
+<h2>6. Servicios de terceros</h2>
+<p>
+Este proyecto no está afiliado ni patrocinado
+oficialmente por Pinterest.
+</p>
+
+<h2>7. Contacto</h2>
+<p>
+Para consultas relacionadas con este proyecto,
+se habilitará un medio de contacto cuando esté
+disponible.
+</p>
+
+</main>
+</body>
+</html>
